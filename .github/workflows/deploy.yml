@@ -6,6 +6,7 @@ on:
     branches:
       - main
       - claude/sharp-noether-m5jnhg
+      - claude/mahjong-quiz-app-hxk4dq
   workflow_dispatch:
 
 # GitHub Pages へのデプロイに必要な権限
